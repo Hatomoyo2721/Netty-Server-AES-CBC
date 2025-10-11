@@ -19,7 +19,7 @@ This repository is paired with the client project:
 - Built on **Netty 4.x** (asynchronous and non-blocking I/O).
 - Uses **AES-CBC** for symmetric encryption.
 - Optionally integrates with **RSA key pairs** for secure key exchange.
-- Stores encryption metadata in a **SQLite database (`keys.db`)**.
+- Stores encryption metadata in a **SQLite database (`keys.db`)**. [SQLite Browser](https://sqlitebrowser.org/)
 - Modular and easy to extend for authentication or logging.
 
 ---
